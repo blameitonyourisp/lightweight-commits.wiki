@@ -1,7 +1,7 @@
 See below for an example of a standard commit with the correct format, and some build, revert, and merge commit title examples.
 
 ### Regular
-See below for an example of a full, generic commit with title, body, and git trailers. The body contains all of the probable required sections for describing changes made by a commit. Note that, as [described above](#body), each section in the body is labelled for clarity. The body content also displays examples of most of the suggested allowable markup (emphasis, paragraphs, lists, and references)
+See below for an example of a full, generic commit with title, body, and git trailers. The body contains all of the probable required sections for describing changes made by a commit. Note that, as [[described here|Format#body]], each section in the body is labelled for clarity. The body content also displays examples of most of the suggested allowable markup (emphasis, paragraphs, lists, and references)
 
 ```
 ext! Remove useful feature
