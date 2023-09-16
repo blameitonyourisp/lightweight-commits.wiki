@@ -42,7 +42,7 @@ Consult the following table for commits which update repository dependencies or 
 | `Upgrade` | Upgrade (semver major) version of a dependency, may require any or no update to the semver version number depending on changes required to use the updated dependency |
 | `Migrate` | Migrate to a different dependency, may require any or no update to the semver version number depending on changes required to use the new dependency |
 
-A commit which adds a dependency will not change internal or external code, and will only be adding the dependency for use in future features. Therefore, for adding a dependency in the first instance, since no existing code in the repository will be using that dependency at time of adding, we can use the `Add` verb in conjunction with the `cfg` (config) [title noun](#title-nouns).
+A commit which adds a dependency will not change internal or external code, and will only be adding the dependency for use in future features. Therefore, for adding a dependency in the first instance, since no existing code in the repository will be using that dependency at time of adding, we can use the `Add` verb in conjunction with the `cfg` (config) [[title noun|Title Nouns]].
 
 ### Build, Revert and Merge
 Consult the following table for descriptions of the build, revert, and merge verbs.
