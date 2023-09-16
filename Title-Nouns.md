@@ -1,4 +1,4 @@
-Each git commit title must begin with a three letter title noun abbreviation. This abbreviation is a noun reflecting the type/location/scope of code being affected by the commit, i.e. the *type* of the *subject* of the commit. The type of code change being made to the subject of the commit is described by the [summary verb](#summary-verbs). Please see the following table for the recommended title nouns.
+Each git commit title must begin with a three letter title noun abbreviation. This abbreviation is a noun reflecting the type/location/scope of code being affected by the commit, i.e. the *type* of the *subject* of the commit. The type of code change being made to the subject of the commit is described by the [[summary verb|Summary Verbs]]. Please see the following table for the recommended title nouns.
 
 | Abbreviation | Expanded          | Description                                                  |
 | ------------ | ----------------- | ------------------------------------------------------------ |
