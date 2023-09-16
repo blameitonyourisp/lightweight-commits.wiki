@@ -6,10 +6,10 @@ With respect to general formatting, the commit title should have a maximum lengt
 
 The title must have a maximum length of 50 characters, and should have the format shown in the code block immediately above. Please see below for details on each component:
 
-1. `<noun-abbr>` - Three letter noun abbreviation describing the *type* of the *object* of a commit ([see here](#title-nouns))
-2. `<semver-flag>` - Single character flag describing the impact a commit will have on the [semver](https://semver.org/) version number of a package ([see here](#semver-flags))
+1. `<noun-abbr>` - Three letter noun abbreviation describing the *type* of the *object* of a commit ([[see here|Title Nouns]])
+2. `<semver-flag>` - Single character flag describing the impact a commit will have on the [semver](https://semver.org/) version number of a package ([[see here|Semver Flags]])
 3. `<whitespace>` - Single space separating the summary
-4. `<summary>` - Summary of commit in imperative mood, starting in uppercase, not ending with a ".", and leading with a verb describing the *type* of *changes* a commit makes. The summary should make sense as standalone sentence ([see here](#summary-verbs))
+4. `<summary>` - Summary of commit in imperative mood, starting in uppercase, not ending with a ".", and leading with a verb describing the *type* of *changes* a commit makes. The summary should make sense as standalone sentence ([[see here|Summary Verbs]])
 
 ### Body
 
@@ -29,7 +29,7 @@ The body must be separated from the title by *one* (1) blank line. The body must
 		1. Any link will be inserted using markdown references in order to prevent awkward line wrapping and/or the body of the commit having lines longer than 72 characters where long links are required
 		2. Markdown references may also be used to provide additional text information/explanation which would otherwise clutter the body of the commit or adversely affect readability 
 		3. To insert a reference in the body of the commit, use `[^<ref-name>]` (bracket-caret-name-bracket) inline with the text where the link/explanation would be placed
-		4. To provide the footer reference for a given number, use `[^<ref-name>]: <reference>` (bracket-caret-name-bracket-colon-space-link) in the footer section ([see here](#footer))
+		4. To provide the footer reference for a given number, use `[^<ref-name>]: <reference>` (bracket-caret-name-bracket-colon-space-link) in the footer section ([[see here|Format#footer]])
 		5. Use sequential numbers for the default `<ref-name>` (reference name), or alternatively use *unique* custom strings which identify/briefly describe the reference (do *not* use "see here" or other generic strings, as these will not be uniquely identifiable in the footer)
 
 The body should contain some or all of the following named sections, describing changes in imperative mood prose consistent with the commit title (the named sections included in a given commit body should also follow the order listed below):
@@ -78,4 +78,4 @@ Trailers can be used for storing values including, but not limited to some of th
 3. `scope: <path/to/module>`
 4. `issues: array of related issue ids`
 
-Most [git trailers](https://git-scm.com/docs/git-interpret-trailers) are used for automation processes such as closing issues. In order to [parse git trailers](#parsing-git-trailers), the value of each git trailer should follow a known and expected format (git trailer values can be any arbitrarily formatted string, although obviously this is pointless for the purposes of automation etc.). The expected format for a given trailer value will depend on the implementation of commit parsing/automation within your repository. For example the `co-authored-by: <git-user>` may be expected to have a value formatted as and email. In any case, it is recommended that when parsing [git trailers](https://git-scm.com/docs/git-interpret-trailers), the value is interpreted as an array generated form the string value of the trailer split on single whitespace characters. In this case git trailers with array-like values are possible, and in the edge cases where a full string is required, the original string can be recovered by joining the array.
+Most [git trailers](https://git-scm.com/docs/git-interpret-trailers) are used for automation processes such as closing issues. In order to [[parse git trailers|Changelog#parsing-git-trailers]], the value of each git trailer should follow a known and expected format (git trailer values can be any arbitrarily formatted string, although obviously this is pointless for the purposes of automation etc.). The expected format for a given trailer value will depend on the implementation of commit parsing/automation within your repository. For example the `co-authored-by: <git-user>` may be expected to have a value formatted as and email. In any case, it is recommended that when parsing [git trailers](https://git-scm.com/docs/git-interpret-trailers), the value is interpreted as an array generated form the string value of the trailer split on single whitespace characters. In this case git trailers with array-like values are possible, and in the edge cases where a full string is required, the original string can be recovered by joining the array.
